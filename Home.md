@@ -1,3 +1,5 @@
+[![Image](https://gyazo.com/94c53171303deea55ce358084fc14f34/thumb/1000)](https://gyazo.com/94c53171303deea55ce358084fc14f34)<br>
+  
 ## ガントチャート  
 https://docs.google.com/spreadsheets/d/1rZSY6sIHiqma3wfCZlc0VfQShNk4p8xttAYcbcuuq18/edit#gid=0  
   
@@ -14,6 +16,7 @@ https://github.com/box16/Textbook-of-analysis-of-demons-by-Python/projects/1
 
 ## 出題範囲
 https://www.pythonic-exam.com/exam/analyist  
+[![Image](https://gyazo.com/f9b6c889b4c4f34935e16a895e6599ae/thumb/1000)](https://gyazo.com/f9b6c889b4c4f34935e16a895e6599ae)
 
 ## 模擬試験
 https://study.prime-strategy.co.jp/  
