@@ -13,7 +13,7 @@ https://scrapbox.io/InoueStudying/Python%E3%81%AB%E3%82%88%E3%82%8B%E3%81%82%E3%
 https://github.com/box16/Textbook-of-analysis-of-demons-by-Python/projects/1
 
 ## 出題範囲
-
+https://www.pythonic-exam.com/exam/analyist  
 
 ## 模擬試験
 https://study.prime-strategy.co.jp/  
