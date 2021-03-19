@@ -1,1 +1,1 @@
-[コード検索の方法]()
+[コード検索の方法](https://github.com/box16/Textbook-of-analysis-of-demons-by-Python/wiki/%E3%82%B3%E3%83%BC%E3%83%89%E6%A4%9C%E7%B4%A2%E3%81%AE%E6%96%B9%E6%B3%95)
