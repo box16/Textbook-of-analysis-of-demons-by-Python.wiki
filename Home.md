@@ -12,6 +12,9 @@ https://scrapbox.io/InoueStudying/Python%E3%81%AB%E3%82%88%E3%82%8B%E3%81%82%E3%
 45日中稼働可能日が8割と見て、36日分  
 *  一日2.75 -> 3タスクこなせば良い
   
+## 出題範囲完了  
+とりあえず、模擬試験3回分こなして、それを受けて補強勉強で1週間当たりをめどに試験に挑む感じで  
+
 https://github.com/box16/Textbook-of-analysis-of-demons-by-Python/projects/1
 
 ## 出題範囲
